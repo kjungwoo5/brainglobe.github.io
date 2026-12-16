@@ -26,8 +26,8 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../../_static/css/custom.css?v=3215791a" />
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
@@ -40,10 +40,10 @@
     <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
     <script src="../../../_static/documentation_options.js?v=d45e8c67"></script>
     <script src="../../../_static/doctools.js?v=9bcbadda"></script>
@@ -555,6 +555,10 @@
 <li class="toctree-l4"><a class="reference internal" href="../api/brainglobe_atlasapi.descriptors.format_meshes_stub.html">format_meshes_stub</a></li>
 </ul>
 </details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../api/brainglobe_atlasapi.callback.html">brainglobe_atlasapi.callback</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="../api/brainglobe_atlasapi.callback.AtlasCallback.html">AtlasCallback</a></li>
+</ul>
+</details></li>
 <li class="toctree-l3"><a class="reference internal" href="../api/brainglobe_atlasapi.atlas_name.html">brainglobe_atlasapi.atlas_name</a></li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="../api/brainglobe_atlasapi.list_atlases.html">brainglobe_atlasapi.list_atlases</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l4"><a class="reference internal" href="../api/brainglobe_atlasapi.list_atlases.add_atlas_to_row.html">add_atlas_to_row</a></li>
@@ -621,6 +625,7 @@
 <li class="toctree-l4"><a class="reference internal" href="../api/brainglobe_atlasapi.atlas_generation.validate_atlases.validate_image_dimensions.html">validate_image_dimensions</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../api/brainglobe_atlasapi.atlas_generation.validate_atlases.validate_mesh_matches_image_extents.html">validate_mesh_matches_image_extents</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../api/brainglobe_atlasapi.atlas_generation.validate_atlases.validate_metadata.html">validate_metadata</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../api/brainglobe_atlasapi.atlas_generation.validate_atlases.validate_nested_metadata_structure.html">validate_nested_metadata_structure</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../api/brainglobe_atlasapi.atlas_generation.validate_atlases.validate_template_image_pixels.html">validate_template_image_pixels</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../api/brainglobe_atlasapi.atlas_generation.validate_atlases.validate_unique_acronyms.html">validate_unique_acronyms</a></li>
 </ul>
@@ -1698,6 +1703,26 @@ This atlas is only available at 39μm resolution:</p>
 </ul>
 <p><a class="reference external" href="https://neuroglancer-demo.appspot.com/#!https://brainglobe.s3.amazonaws.com/ng_state_files/whs_sd_rat.json"><img alt="View in neuroglancer" src="https://img.shields.io/badge/Neuroglancer-View%20atlas-blue" /></a></p>
 </section>
+<section id="sigma-ex-vivo-rat-brain-atlas">
+<h3><a class="reference external" href="https://doi.org/10.1038/s41467-019-13575-7">SIGMA Ex-vivo Rat Brain Atlas</a><a class="headerlink" href="#sigma-ex-vivo-rat-brain-atlas" title="Link to this heading">#</a></h3>
+<p>This atlas pairs a population-based Wistar rat (<em>Rattus norvegicus</em>) T2*-weighted MRI reference with 222 Waxholm v4 anatomical region labels registered to ex-vivo SIGMA v2 space.
+It uses the full-head reference image supplied with the source annotation and includes the Waxholm anatomical hierarchy and meshes for annotated regions and parent structures.</p>
+<p>This atlas is available at 90 µm isotropic resolution:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">sigma_exvivo_rat_90um</span></code></p></li>
+</ul>
+<p><a class="reference external" href="https://neuroglancer-demo.appspot.com/#!https://brainglobe.s3.amazonaws.com/ng_state_files/sigma_exvivo_rat.json"><img alt="View in neuroglancer" src="https://img.shields.io/badge/Neuroglancer-View%20atlas-blue" /></a></p>
+</section>
+<section id="sigma-in-vivo-rat-brain-atlas">
+<h3><a class="reference external" href="https://doi.org/10.1038/s41467-019-13575-7">SIGMA In-vivo Rat Brain Atlas</a><a class="headerlink" href="#sigma-in-vivo-rat-brain-atlas" title="Link to this heading">#</a></h3>
+<p>This atlas pairs a population-based Wistar rat T2-weighted MRI reference with 222 Waxholm v4 region identities registered to in-vivo SIGMA v2 space.
+It includes the anatomical hierarchy, regional and parent meshes, and grey matter, white matter and cerebrospinal fluid probability maps aligned to the MRI reference.</p>
+<p>This atlas is available at 150 µm isotropic resolution:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">sigma_invivo_rat_150um</span></code></p></li>
+</ul>
+<p><a class="reference external" href="https://neuroglancer-demo.appspot.com/#!https://brainglobe.s3.amazonaws.com/ng_state_files/sigma_invivo_rat.json"><img alt="View in neuroglancer" src="https://img.shields.io/badge/Neuroglancer-View%20atlas-blue" /></a></p>
+</section>
 <section id="swc-female-rat-brain-atlas">
 <h3><a class="reference external" href="https://brainglobe.info/blog/swc-female-rat-atlas.html#native-female-rat-atlas">SWC Female Rat Brain Atlas</a><a class="headerlink" href="#swc-female-rat-brain-atlas" title="Link to this heading">#</a></h3>
 <p>This atlas is a population-based anatomical template generated from female Lister Hooded rats (5–8 weeks old) using automated serial two-photon tomography.
@@ -1880,9 +1905,9 @@ neuroimaging data.</p>
 <section id="bird">
 <h2>Bird<a class="headerlink" href="#bird" title="Link to this heading">#</a></h2>
 <section id="eurasian-blackcap-atlas">
-<h3><a class="reference external" href="https://doi.org/10.1101/2025.03.04.641293">Eurasian blackcap atlas</a><a class="headerlink" href="#eurasian-blackcap-atlas" title="Link to this heading">#</a></h3>
+<h3><a class="reference external" href="https://doi.org/10.1016/j.cub.2026.03.034">Eurasian blackcap atlas</a><a class="headerlink" href="#eurasian-blackcap-atlas" title="Link to this heading">#</a></h3>
 <p>This is a serial section two-photon atlas of the Eurasian blackcap (Sylvia atricapilla)
-built by the BrainGlobe team (<a class="reference external" href="https://doi.org/10.1101/2025.03.04.641293">Sirmpilatze et al. (2025)</a>).
+built by the BrainGlobe team (<a class="reference external" href="https://doi.org/10.1016/j.cub.2026.03.034">Sirmpilatze et al. (2026)</a>).
 For more details please see <a class="reference internal" href="../../../projects/blackcap/index.html"><span class="doc std std-doc">the project page</span></a>.</p>
 <p>This atlas is only available at 25μm resolution:</p>
 <ul class="simple">
@@ -2029,6 +2054,8 @@ provided by Virtual Fly Brain.</p>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rat">Rat</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#waxholm-space-atlas-of-the-sprague-dawley-rat-brain">Waxholm Space atlas of the Sprague Dawley rat brain</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sigma-ex-vivo-rat-brain-atlas">SIGMA Ex-vivo Rat Brain Atlas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sigma-in-vivo-rat-brain-atlas">SIGMA In-vivo Rat Brain Atlas</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#swc-female-rat-brain-atlas">SWC Female Rat Brain Atlas</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#waxholm-aligned-swc-female-rat-atlas">Waxholm-aligned SWC Female Rat Atlas</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#duke-developmental-rat-brain-atlas">Duke Developmental Rat Brain Atlas</a></li>
@@ -2094,8 +2121,8 @@ provided by Virtual Fly Brain.</p>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -2109,7 +2136,7 @@ Created using <a href="https://sphinx-doc.org/">Sphinx</a> 8.2.3.
 <p class="theme-version">
 Built with the
 <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a>
-0.24.0.
+0.25.0.
 </p></div>
       
     </div>

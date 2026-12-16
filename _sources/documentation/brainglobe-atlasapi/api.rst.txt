@@ -24,6 +24,7 @@ Information on specific functions, classes, and methods.
     brainglobe_atlasapi.structure_class
     brainglobe_atlasapi.structure_tree_util
     brainglobe_atlasapi.descriptors
+    brainglobe_atlasapi.callback
     brainglobe_atlasapi.atlas_name
     brainglobe_atlasapi.list_atlases
     brainglobe_atlasapi.update_atlases
