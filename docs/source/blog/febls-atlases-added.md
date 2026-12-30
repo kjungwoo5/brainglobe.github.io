@@ -9,15 +9,15 @@ language: English
 
 # The FeBls Female Mouse Brain Atlases have been added to BrainGlobe
 
-When using brain atlases, it is vital that the atlas matches specifically to the animal model in question. Many mouse brain atlases are either restricted to male mice, or a combination across all sexes. This can be a problem in comparative research, or research specifically on female mice. To address this shortcoming of existing mouse brain templates, [Stoehrmann et al. (2024)](https://world-wide.org/fens-24/novel-vivo-template-female-c40lw2ab) created a novel in-vivo MRI averaged template of exclusively female mouse brains, called the Female Black six (FeBls) template brain. This was created by imaging 80 female mice with 9.4 T MRI scanners, and using their axial and coronal scans to create a 60μm isotropic brain template. The samples were aligned based on tissue probability maps provided by the Turone Mouse Brain Template and Atlas ([TMBTA](https://doi.org/10.1016/j.neuroimage.2021.117776)). Then, various commonly used mouse brain atlases were registered to the FeBls template space, including the [Allen](https://doi.org/10.1016/j.cell.2020.04.007), [DSURQE](https://doi.org/10.1038/s41467-018-04921-2) and [TMBTA](https://doi.org/10.1016/j.neuroimage.2021.117776) mouse brain atlases. Both their templates and annotations were warped to fit the FeBls template mouse brain, and are all provided as part of this atlas set. We have packaged these atlases into BrainGlobe to make them available through the BrainGlobe ecosystem. 
+When using brain atlases, it is vital that the atlas matches specifically to the animal model in question. Many mouse brain atlases are either restricted to male mice, or a combination across all sexes. This can be a problem in comparative research, or research specifically on female mice. To address this shortcoming of existing mouse brain templates, [Stoehrmann et al. (2024)](https://doi.org/10.1080/07853890.2026.2753239) created a novel in-vivo MRI averaged template of exclusively female mouse brains, called the Female Black six (FeBls) template brain. This was created by imaging 80 female mice with 9.4 T MRI scanners, and using their axial and coronal scans to create a 60μm isotropic brain template. The samples were aligned based on tissue probability maps provided by the Turone Mouse Brain Template and Atlas ([TMBTA](https://doi.org/10.1016/j.neuroimage.2021.117776)). Then, various commonly used mouse brain atlases were registered to the FeBls template space, including the [Allen](https://doi.org/10.1016/j.cell.2020.04.007), [DSURQE](https://doi.org/10.1038/s41467-018-04921-2) and [TMBTA](https://doi.org/10.1016/j.neuroimage.2021.117776) mouse brain atlases. Both their templates and annotations were warped to fit the FeBls template mouse brain, and are all provided as part of this atlas set. We have packaged these atlases into BrainGlobe to make them available through the BrainGlobe ecosystem.
 
-We have packaged the following atlases: 
+We have packaged the following atlases:
 * `febls_allen_mouse_60um`
 * `febls_dsurqe_mouse_60um`
 * `febls_tmbta_mouse_60um`
 
 
-![coronal sections of the febls female mouse brain atlases](./images/febls_coronal.PNG)
+![coronal sections of the febls female mouse brain atlases](./images/febls_coronal.png)
 
 **Figure 1. Coronal sections of the templates and annotations available as part of these atlases. Top: FeBls template brain. Left and bottom left: Allen template brain and annotations. Middle and bottom middle: TMBTA template brain and annotations. Right and bottom right: DSURQE template brain and annotations. All templates and annotations are warped to FeBls space.**
 
