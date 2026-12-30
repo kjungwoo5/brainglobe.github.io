@@ -9,7 +9,7 @@ language: English
 
 # An atlas for the domestic sheep, _Ovis aries_, has been added to BrainGlobe
 
-[Williams et al.](https://doi.org/10.1021/acschemneuro.4c00561) have created a stereotaxic grey matter atlas for the domestic sheep, originally to study brain abnormalities in a Huntington's disease model. The template for this atlas was created by [Nitzsche et al.](https://doi.org/10.3389/fnana.2015.00069) by averaging the T1-weighted MRI images of 16 Merino sheep, which was manually segmented to produce this grey matter atlas. This atlas is now available through the BrainGlobe Atlas API, and is the first sheep brain atlas to be added to BrainGlobe. 
+[Williams et al.](https://doi.org/10.1021/acschemneuro.4c00561) have created a stereotaxic grey matter atlas for the domestic sheep, originally to study brain abnormalities in a Huntington's disease model. The template for this atlas was created by [Nitzsche et al.](https://doi.org/10.3389/fnana.2015.00069) by averaging the T1-weighted MRI images of 14 Merino sheep, which was manually segmented to produce this grey matter atlas. This atlas is now available through the BrainGlobe Atlas API, and is the first sheep brain atlas to be added to BrainGlobe. 
 
 - **Atlas name:** `williams_sheep_500um`
 - **Resolution:** 500 µm isotropic
